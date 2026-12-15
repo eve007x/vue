@@ -5,7 +5,7 @@ const weight = ref()
 const height = ref()
 const bmi = ref()
 function calculate(){
-  bmi.value = weight.value/((height.vue/100)*(height.value/100))
+  bmi.value = weight.value / ((height.vue/100)*(height.value/100))
   console.log
 
 }
